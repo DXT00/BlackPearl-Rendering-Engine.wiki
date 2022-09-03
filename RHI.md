@@ -1,0 +1,1 @@
+BlackPearl 支持OpenGL和DirectX12 API，每个类会通过RHI屏蔽底层接口，Demo开发只需关注类本身即可
