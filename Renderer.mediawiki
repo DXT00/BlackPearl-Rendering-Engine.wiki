@@ -1,4 +1,5 @@
-BlackPearl 支持多种渲染器，代码在src/BlackPeral/Renderer目录下，主要分为以下两种 
+BlackPearl 支持多种渲染器，代码在src/BlackPeral/Renderer目录下，主要分为以下两种
+
 1.光栅化渲染器 
   1）绘制一个三角形 
     OpenGL: 
