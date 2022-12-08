@@ -3,6 +3,8 @@
 1) 创建含有多层mipmap的depth map
     注意：如果上一层的mipmap长或者宽不是偶数，则需要把边界的像素深度算上
 
+代码如下：
+
 ```
 in vec2 TexCoord;
 vec2 offset[4] = {
@@ -47,6 +49,8 @@ void main(void) {
     gl_FragDepth = maxZ;
 }
 ```
+LOD1-LOD4
+![hizLOD](https://github.com/DXT00/BlackPearl-Rendering-Engine/blob/raytracing_v1.0/results/hiz-depth1-4.png)
 
 2) 通过compute shader 在GPU中做Hiz和视锥体culling
 3) 绘制可见物体
