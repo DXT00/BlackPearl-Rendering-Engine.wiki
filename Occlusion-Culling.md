@@ -3,6 +3,8 @@
 1) 创建含有多层mipmap的depth map
     注意：如果上一层的mipmap长或者宽不是偶数，则需要把边界的像素深度算上
 
+![hiz mipmap generate](https://github.com/DXT00/BlackPearl-Rendering-Engine/blob/raytracing_v1.0/results/hiz.png)
+
 代码如下：
 
 ```
