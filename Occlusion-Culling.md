@@ -49,7 +49,7 @@ void main(void) {
     gl_FragDepth = maxZ;
 }
 ```
-LOD1-LOD4
+LOD1-LOD4 (左下，右下，左上，右上）
 ![hizLOD](https://github.com/DXT00/BlackPearl-Rendering-Engine/blob/raytracing_v1.0/results/hiz-depth1-4.png)
 
 2) 通过compute shader 在GPU中做Hiz和视锥体culling
