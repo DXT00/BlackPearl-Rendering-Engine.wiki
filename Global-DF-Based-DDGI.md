@@ -33,5 +33,12 @@ volume内的probe 做trace---》 irradiance 和distance
 
 <img width="831" height="806" alt="image" src="https://github.com/user-attachments/assets/7886ee81-0e21-4aec-af4c-cdc5f6d551d7" />
 
+Probe Grid Irradiance
+<img width="929" height="328" alt="image" src="https://github.com/user-attachments/assets/7c8c29aa-122a-49dd-8b4c-d9b318d033d8" />
 
+Probe Grid Distance
+<img width="924" height="327" alt="image" src="https://github.com/user-attachments/assets/226fa66f-c8dd-4a50-ae4a-830f40434117" />
+
+IndirectLight:
+<img width="690" height="682" alt="image" src="https://github.com/user-attachments/assets/60ca4e85-8175-46ad-991e-7794b99cadfc" />
 
