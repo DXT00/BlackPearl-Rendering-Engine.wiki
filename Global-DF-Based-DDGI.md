@@ -5,7 +5,9 @@ Light probe grid 做 global df tracing， 场景做  Map Manager 分块，每个
 
 ### 主要有以下4个步骤：
 1）global df 生成 https://www.cnblogs.com/Gr-blogs/p/18027749  --》 生成相机范围内的clipmap 
+
 2）voxel 生成  ->分区voxel， 所有area都做voxelize
+
 3) probe 做tracing: TODO:: sdf覆盖 范围内的voxel 和 volume grid都要做更新， 根据sdf trace到对应的体素后，采集 base color ,camera九宫格范围
 
 for(auto volume: all scene volumes)
