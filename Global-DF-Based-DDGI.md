@@ -4,11 +4,17 @@ Light probe grid 做 global df tracing， 场景做  Map Manager 分块，每个
 
 
 ### 主要有以下4个步骤：
-1）global df 生成 https://www.cnblogs.com/Gr-blogs/p/18027749  --》 生成相机范围内的clipmap 
+1）global df 生成
 
-2）voxel 生成  ->分区voxel， 所有area都做voxelize
+通过Object culling 生成相机范围内的3层clipmap 
 
-3) probe 做tracing: TODO:: sdf覆盖 范围内的voxel 和 volume grid都要做更新， 根据sdf trace到对应的体素后，采集 base color ,camera九宫格范围
+2）voxel 生成 
+
+分区voxel， 所有area都做voxelize
+
+3) probe 做tracing
+
+sdf覆盖 范围内的voxel 和 volume grid都要做更新， 根据sdf trace到对应的体素后，采集 base color ,camera九宫格范围
 
 ```
 for(auto volume: all scene volumes)
@@ -25,6 +31,7 @@ volume内的probe 做trace---》 irradiance 和distance
 --》切比雪夫加三线性插值，采集 附近的8个probe, 生成sreen space irradiance 贴图
 
 
+<img width="831" height="806" alt="image" src="https://github.com/user-attachments/assets/7886ee81-0e21-4aec-af4c-cdc5f6d551d7" />
 
-<img width="841" height="814" alt="image" src="https://github.com/user-attachments/assets/cbc8b2f0-e157-4bc2-a8c2-025f979279dd" />
+
 
