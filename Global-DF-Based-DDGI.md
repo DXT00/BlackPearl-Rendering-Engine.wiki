@@ -39,6 +39,7 @@ Probe Grid Irradiance
 Probe Grid Distance
 <img width="924" height="327" alt="image" src="https://github.com/user-attachments/assets/226fa66f-c8dd-4a50-ae4a-830f40434117" />
 
-IndirectLight:
+IndirectLight
+
 <img width="690" height="682" alt="image" src="https://github.com/user-attachments/assets/60ca4e85-8175-46ad-991e-7794b99cadfc" />
 
