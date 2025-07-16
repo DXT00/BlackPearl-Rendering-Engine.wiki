@@ -1,5 +1,7 @@
 ## 1. SDF SW Tracing 设计
 
+
+
 Light probe grid 做 global df tracing， 场景做  Map Manager 分块，每个分块分别做voxelize， 交点通过场景 voxel 3d texture拿到颜色, 获取一次bounce 间接光照
 
 
