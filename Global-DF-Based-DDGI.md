@@ -10,14 +10,14 @@ Light probe grid 做 global df tracing， 场景做  Map Manager 分块，每个
 
 3) probe 做tracing: TODO:: sdf覆盖 范围内的voxel 和 volume grid都要做更新， 根据sdf trace到对应的体素后，采集 base color ,camera九宫格范围
 
-for(auto volume: all scene volumes)
-{
-找到当前 area的voxel，相机范围内的gdf
+`for(auto volume: all scene volumes)`
+`{`
+`找到当前 area的voxel，相机范围内的gdf`
 
-volume内的probe 做trace---》 irradiance 和distance
-和上一帧的irradiance 做融合
-// todo:边界衰减处理
-}
+`volume内的probe 做trace---》 irradiance 和distance`
+`和上一帧的irradiance 做融合`
+`// todo:边界衰减处理`
+`}`
 
 4）probe 采集 
 --》切比雪夫加三线性插值，采集 附近的8个probe, 生成sreen space irradiance 贴图
